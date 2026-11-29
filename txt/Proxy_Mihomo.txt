@@ -577,7 +577,6 @@
 +.a4e8s8k3.map2.ssl.hwcdn.net
 +.a7sex.com
 +.aa77kk.com
-+.aaa
 +.aaagradeheadphones.com
 +.aaapp.cyou
 +.aabb1802.com
@@ -1526,6 +1525,7 @@
 +.aporntv.com
 +.apornvideo.com
 +.app
++.app+.aaa
 +.app-analytics-services.com
 +.app-dynamics.com
 +.app-measurement-cn.com
@@ -3326,7 +3326,6 @@
 +.bmw-motorrad-test-ride.com
 +.bmw-motorrad.co
 +.bmw-motorrad.com
-+.bmw-motorrad.riowarediy.com
 +.bmw-motorsport.com
 +.bmw-mountains.com
 +.bmw-museum.com
@@ -7776,7 +7775,6 @@
 +.fqok.org
 +.fqrouter.com
 +.fr
-+.fr-beatsbydrest000webhost.com
 +.fr-beatsbydrestore.com
 +.fracebook.com
 +.fragment.com
@@ -8734,7 +8732,6 @@
 +.godsdirectcontact.org
 +.godsimmediatecontact.com
 +.goduckgo.com
-+.goernhard.org
 +.gofile.me
 +.gofucker.com
 +.gofuckmenow.com
@@ -19132,7 +19129,6 @@
 +.thisvidscat.net
 +.thlib.org
 +.thomasbernhard.org
-+.thomasbore.com
 +.thomsonreuters.cn
 +.thomsonreuters.com
 +.thomsonreuters.com.hk
@@ -20716,7 +20712,6 @@
 +.w3schools.com
 +.w6un.com
 +.wa.me
-+.wa000webhost.com
 +.waccas.com
 +.waffle1999.com
 +.wahas.com
