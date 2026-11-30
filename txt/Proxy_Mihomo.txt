@@ -567,6 +567,7 @@
 +.9xav.cc
 +.9xlove.xyz
 +.9zipai.net
++.a+.aaa
 +.a-hentai.tv
 +.a-msedge.net
 +.a-normal-day.com
@@ -1525,7 +1526,6 @@
 +.aporntv.com
 +.apornvideo.com
 +.app
-+.app+.aaa
 +.app-analytics-services.com
 +.app-dynamics.com
 +.app-measurement-cn.com
@@ -17978,6 +17978,7 @@
 +.sneakme.net
 +.snjulebu.com
 +.snk-corp.info
++.snkesports.com
 +.snkplaymore.info
 +.snow.me
 +.snowcorp.com
