@@ -567,7 +567,6 @@
 +.9xav.cc
 +.9xlove.xyz
 +.9zipai.net
-+.a+.aaa
 +.a-hentai.tv
 +.a-msedge.net
 +.a-normal-day.com
@@ -578,6 +577,7 @@
 +.a4e8s8k3.map2.ssl.hwcdn.net
 +.a7sex.com
 +.aa77kk.com
++.aaa
 +.aaagradeheadphones.com
 +.aaapp.cyou
 +.aabb1802.com
@@ -1103,6 +1103,7 @@
 +.aliaswavefront.com
 +.alibabacloud.com
 +.alibabacloud.com.hk
++.alibabacloudsso.com
 +.alicloud.com
 +.aliengu.com
 +.alienware.biz
