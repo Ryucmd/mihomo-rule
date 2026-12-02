@@ -574,7 +574,6 @@
 +.a0pple.net
 +.a1av.xyz
 +.a2z.com
-+.a4e8s8k3.map2.ssl.hwcdn.net
 +.a7sex.com
 +.aa77kk.com
 +.aaa
@@ -5259,7 +5258,6 @@
 +.dataframeworks.com
 +.datalabour.com
 +.dataliberation.org
-+.datarouter.apps.netherrealm.com
 +.datasheets360.com
 +.datawav.club
 +.date2night.xyz
@@ -6783,7 +6781,6 @@
 +.f1.com
 +.f1tv.com
 +.f2pool.com
-+.f3b7q2p3.ssl.hwcdn.net
 +.f5pf.com
 +.f6.security
 +.f6988.com
@@ -8737,7 +8734,6 @@
 +.gofucker.com
 +.gofuckmenow.com
 +.gofundme.com
-+.gog-cdn-lumen.secure2.footprint.net
 +.gog-services.com
 +.gog-statics.com
 +.gog.com
@@ -9998,7 +9994,6 @@
 +.htlvbooks.com
 +.html5rocks.com
 +.htnewbooks.com
-+.http-intake.logs.us5.datadoghq.com
 +.httpfacebook.com
 +.https443.net
 +.https443.org
@@ -19892,7 +19887,6 @@
 +.uberproxy.net
 +.ubi.com
 +.ubisoft.com
-+.ubisoft.siteintercept.qualtrics.com
 +.ubisoftconnect.com
 +.ublock.org
 +.ubncloud.com
