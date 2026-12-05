@@ -14835,6 +14835,7 @@
 +.open.com.hk
 +.openai.com
 +.openai.org
++.openaimerge.com
 +.openallweb.com
 +.openamt.com
 +.openapiplatform.com
@@ -16327,6 +16328,7 @@
 +.qcomgeo2.com
 +.qctconnect.com
 +.qdiehzz7.me
++.qgcmz.com
 +.qhigh.com
 +.qi-gong.me
 +.qiandao.today
@@ -17254,6 +17256,7 @@
 +.seaporn.org
 +.seapuff.com
 +.search.com
++.searchgpt.com
 +.searchlightpictures.com
 +.searchtruth.com
 +.searx.me
@@ -20701,6 +20704,7 @@
 +.waccas.com
 +.waffle1999.com
 +.wahas.com
++.waifulabs.com
 +.waigaobu.com
 +.waikeung.org
 +.wailaike.net
@@ -21647,6 +21651,7 @@
 +.xn--s9brj9c
 +.xn--sgt856gbjl.cc
 +.xn--sjqr38j.com
++.xn--tiq30f9x7a5ym3tz.com
 +.xn--tkry91n.com
 +.xn--u2u927b.com
 +.xn--ubt498knmf.com
