@@ -1,4 +1,5 @@
 +.000webhost.com
++.01.com
 +.01.org
 +.02weqj32.com
 +.030buy.com
@@ -161,7 +162,6 @@
 +.1password.co
 +.1password.com
 +.1password.community
-+.1password.drift.click
 +.1passwordservices.com
 +.1passwordusercontent.com
 +.1point3acres.com
@@ -394,6 +394,7 @@
 +.5ch.net
 +.5fang.cc
 +.5i01.com
++.5ialition.com
 +.5isotoi5.org
 +.5lml.com
 +.5maodang.com
@@ -3843,6 +3844,7 @@
 +.bybit.biz
 +.bybit.cloud
 +.bybit.com
++.bybit.org
 +.bybitglobal.com
 +.bycbe.com
 +.bycsi.com
@@ -7331,6 +7333,7 @@
 +.fetlife.com
 +.fevernet.com
 +.ffacebook.com
++.ffbbbdc6d3c353211fe2ba39c9f744cd.com
 +.ffddff.com
 +.fffdm.com
 +.fffucked.com
@@ -16180,7 +16183,7 @@
 +.protonstatus.com
 +.protonvpn.com
 +.protonweb.com
-+.provideocoalition.com
++.provideoco1password.drift.click
 +.provpnaccounts.com
 +.proxfree.com
 +.proxifier.com
@@ -21238,6 +21241,7 @@
 +.wsjplus.com
 +.wsjshop.com
 +.wsjwine.com
++.wsot2022.com
 +.wtbn.org
 +.wtc
 +.wtf
