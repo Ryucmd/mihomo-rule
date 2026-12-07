@@ -1,5 +1,4 @@
 +.000webhost.com
-+.01.com
 +.01.org
 +.02weqj32.com
 +.030buy.com
@@ -162,6 +161,7 @@
 +.1password.co
 +.1password.com
 +.1password.community
++.1password.drift.click
 +.1passwordservices.com
 +.1passwordusercontent.com
 +.1point3acres.com
@@ -394,7 +394,6 @@
 +.5ch.net
 +.5fang.cc
 +.5i01.com
-+.5ialition.com
 +.5isotoi5.org
 +.5lml.com
 +.5maodang.com
@@ -16183,7 +16182,7 @@
 +.protonstatus.com
 +.protonvpn.com
 +.protonweb.com
-+.provideoco1password.drift.click
++.provideocoalition.com
 +.provpnaccounts.com
 +.proxfree.com
 +.proxifier.com
