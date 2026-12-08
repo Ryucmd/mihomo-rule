@@ -4236,6 +4236,7 @@
 +.cg.play-analytics.com
 +.cgdepot.org
 +.ch
++.ch.com
 +.ch.shvoong.com
 +.chainid.network
 +.championshipseriesleague.com
@@ -6347,6 +6348,7 @@
 +.edx-cdn.org
 +.edx.org
 +.ee
++.ee.xyz
 +.eebay.com
 +.eenike.com
 +.eevpn.com
@@ -8455,6 +8457,7 @@
 +.getboxer.com
 +.getbraintree.com
 +.getbumptop.com
++.getbuzut-tibetain.org
 +.getbuzzsaw.com
 +.getchu.com
 +.getcloak.com
@@ -9922,6 +9925,7 @@
 +.hpsso.com
 +.hpstore-china.com
 +.hpstore-emea.com
++.hpstore-emea.l
 +.hpstore.com
 +.hpstore.corpmerchandise.com
 +.hpstorethailand.com
@@ -10615,6 +10619,7 @@
 +.instastyle.tv
 +.instawank.com
 +.instgram.com
++.institignsystem.com
 +.institut-tibetain.org
 +.instituteofwar.org
 +.instructables.com
@@ -12296,6 +12301,7 @@
 +.lxxlxx.com
 +.ly
 +.lyfhk.net
++.lyfhk.nezsaw.com
 +.lysol.com
 +.lysol.net
 +.lzjscript.com
@@ -12646,6 +12652,7 @@
 +.mcdonalds.hk
 +.mcdonaldsapps.com
 +.mcdonaldsarabia.com
++.mcdonaldspundation.org
 +.mceindex.com
 +.mcfog.com
 +.mcisco.com
@@ -12900,6 +12907,7 @@
 +.midentsolutions.com
 +.midjourney.com
 +.midoushe.com
++.mietancommunity.org
 +.miexnoviadesnuda.com
 +.mihk.hk
 +.mihomeone.info
@@ -13473,6 +13481,7 @@
 +.msftncsi.com
 +.msftnet.org
 +.msftstatic.com
++.msgamesresear.vica.info
 +.msgamesresearch.com
 +.msgamestudios.com
 +.msguancha.com
@@ -14135,6 +14144,7 @@
 +.nftstatic.com
 +.nftstorage.link
 +.ng
++.ng.mietu.net
 +.ngensis.com
 +.ngeo.com
 +.ngfiles.com
@@ -18636,6 +18646,7 @@
 +.sydneytoday.com
 +.syfor.click
 +.syhacked.com
++.sylfog.com
 +.sylfoundation.org
 +.symantec.com
 +.symantecliveupdate.com
@@ -20292,7 +20303,6 @@
 +.viber.co
 +.viber.com
 +.viber.me
-+.vica.info
 +.victimsofcommunism.org
 +.vid.me
 +.vidble.com
