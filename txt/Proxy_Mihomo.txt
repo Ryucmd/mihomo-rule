@@ -8097,11 +8097,13 @@
 +.full:rsshub.woodland.cafe
 +.full:rsshub2.asailor.org
 +.full:ssl-lvlt.cdn.ea.com
++.full:stdtime.gov.hk
 +.full:straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 +.full:time.apple.com
 +.full:time.asia.apple.com
 +.full:time.euro.apple.com
 +.full:time.facebook.com
++.full:time.hko.hk
 +.full:time1.facebook.com
 +.full:time2.facebook.com
 +.full:time3.facebook.com
@@ -18351,6 +18353,7 @@
 +.stcgroup
 +.stcroixmosquito.com
 +.stcroixmosquitoproject.com
++.stdtime.gov.hk
 +.steam-api.com
 +.steam-chat.com
 +.steam.apac.qtlglb.com
@@ -19259,6 +19262,7 @@
 +.tiltbrush.com
 +.timdir.com
 +.time.com
++.time.hko.hk
 +.timefxapp.com
 +.timeinc.net
 +.timelinestoryteller.com
