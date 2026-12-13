@@ -1525,6 +1525,7 @@
 +.aporntv.com
 +.apornvideo.com
 +.app
++.app+.aaa
 +.app-analytics-services.com
 +.app-dynamics.com
 +.app-measurement-cn.com
@@ -5370,7 +5371,6 @@
 +.dellcdn.com
 +.dellcommunity.com
 +.dellcomunidade.com
-+.dellcustomerservice.# NAME: Proxy
 +.dellcustomerservice.com
 +.delldesignsystem.com
 +.delldrivers.com
@@ -11421,7 +11421,6 @@
 +.justtristan.com
 +.justusboys.com
 +.justveryok.com
-+.justveryok.jim.com
 +.juyangbee.xyz
 +.juyangto.info
 +.juyuange.org
@@ -11886,6 +11885,7 @@
 +.lesbiansubmission.com
 +.lesboerotica.net
 +.lester850.info
++.lesurveys.com
 +.letfap.com
 +.lethalhardcore.com
 +.lethalhardcorevr.com
@@ -13178,7 +13178,6 @@
 +.mnewstv.com
 +.mo
 +.mo.co
-+.mo.com
 +.mobatek.net
 +.mobile-icq.com
 +.mobile01.com
@@ -13329,7 +13328,6 @@
 +.monstercasquebeatspascher.net
 +.monstercheapbeatss.com
 +.monstercockland.com
-+.monsterdrebeats-+.aaa
 +.monsterdrebeats-canada.net
 +.monsterdrebeats-usa.com
 +.monsterdrebeats-usa.net
@@ -17156,7 +17154,6 @@
 +.sb
 +.sb-cd.com
 +.sb-telecom.net
-+.sb.com
 +.sb24.com
 +.sberbank.com
 +.sbgkstv.shop
@@ -20060,7 +20057,6 @@
 +.urukawa.com
 +.us
 +.usa-beatsbydreheadphonesonsale.net
-+.usa.com
 +.usacn.com
 +.usaco.org
 +.usatoday.com
