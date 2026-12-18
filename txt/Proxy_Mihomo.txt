@@ -788,8 +788,11 @@
 +.adpl.org.hk
 +.adporn.cc
 +.adpornu.xyz
++.ads-pixiv.net
 +.ads-twitter.com
 +.adsense.com
++.adsensecustomsearchads.com
++.adsenseformobileapps.com
 +.adskcloud.com
 +.adskcloud.net
 +.adskeng.net
@@ -861,6 +864,10 @@
 +.adventuresbydisney.com
 +.advertfan.com
 +.advertisercommunity.com
++.advertiserscommunity.com
++.adwords-community.com
++.adwords.com
++.adwordsexpress.com
 +.adx.promo
 +.ae
 +.ae.org
@@ -1251,6 +1258,7 @@
 +.amatura.com
 +.amazingcuckold.com
 +.amazon
++.amazon-adsystem.com
 +.amazon-fashions.com
 +.amazon-jp-recruiting.com
 +.amazon-lantern.com
@@ -1527,6 +1535,8 @@
 +.aporntv.com
 +.apornvideo.com
 +.app
++.app-ads-services.com
++.app-analytics-services-att.com
 +.app-analytics-services.com
 +.app-dynamics.com
 +.app-measurement-cn.com
@@ -2305,6 +2315,7 @@
 +.b-ok.cc
 +.b-ok.global
 +.b-ok.org
++.b000webhost.com
 +.b0ne.com
 +.b3boos.com
 +.b6b33.com
@@ -2534,6 +2545,7 @@
 +.beats-bydrdre.net
 +.beats-bydre-mall.com
 +.beats-bydrecheapsale.com
++.beats-bydreitbart.com
 +.beats-bydreoutletonline.com
 +.beats-bydreoutletsale.com
 +.beats-bydreoutletsale.net
@@ -3071,6 +3083,7 @@
 +.bing.com
 +.bing.net
 +.bing123.com
++.bingads.com
 +.bingagencyawards.com
 +.bingapis.com
 +.bingapistatistics.com
@@ -3263,6 +3276,7 @@
 +.bluefootcms.com
 +.bluehatil.com
 +.bluehatnights.com
++.bluekai.com
 +.bluemix.com
 +.bluemix.net
 +.bluestacks.com
@@ -3677,6 +3691,7 @@
 +.brother
 +.brotli.org
 +.brourou.com
++.browser.events.data.msn.cn
 +.browser.kagi.com
 +.browser.run
 +.browserleaks.com
@@ -4601,7 +4616,6 @@
 +.click-sec.com
 +.click-url.com
 +.clickserve.cc-dt.com
-+.clickserver.googleads.com
 +.clien.net
 +.climate-server.com
 +.cline.bot
@@ -5150,6 +5164,7 @@
 +.czechmassage.com
 +.czechstreets.com
 +.czechvr.com
++.czechwifeswap.capheneos.org
 +.czechwifeswap.com
 +.cztv117.shop
 +.d-fukyu.com
@@ -5392,6 +5407,7 @@
 +.deluxe.com.hk
 +.delvenetworks.com
 +.demandware.com
++.demdex.net
 +.demo.opera-mini.net
 +.democracy.earth
 +.democrats.org
@@ -5827,6 +5843,8 @@
 +.doubibackup.com
 +.doubiyunbackup.com
 +.doubleclick-cn.net
++.doubleclick.cn
++.doubleclick.com
 +.doubleclick.net
 +.doublethinklab.org
 +.douchi.space
@@ -6874,6 +6892,7 @@
 +.facebook30.net
 +.facebook30.org
 +.facebook4business.com
++.facebookads.com
 +.facebookadvertisingsecrets.com
 +.facebookappcenter.info
 +.facebookappcenter.net
@@ -8019,13 +8038,13 @@
 +.full:1password.drift.click
 +.full:a4e8s8k3.map2.ssl.hwcdn.net
 +.full:adobeereg.com
++.full:ads-img.mozilla.org
++.full:ads.icq.com
++.full:ads.mozilla.org
 +.full:agb9r0ad.qllfkl.com
-+.full:api.viu.now.com
-+.full:apple-tv-plus-press.apple.com
-+.full:azure.microsoft.com
-+.full:azuremarketplace.microsoft.com
++.full:alt-r.my.com
 +.full:bbs.boingboing.net
-+.full:builds.dotnet.microsoft.com
++.full:browser-intake-datadoghq.com
 +.full:bybit.ada.support
 +.full:cbsi.live.ott.irdeto.com
 +.full:cbsplaylistserver.aws.syncbak.com
@@ -8034,13 +8053,10 @@
 +.full:cdn.js7k.com
 +.full:cisco.evergage.com
 +.full:courses.myecnu.org
-+.full:crl.microsoft.com
 +.full:crl.versign.net
 +.full:databank.worldbank.org
 +.full:datarouter.apps.netherrealm.com
 +.full:deutschewelle.h-cdn.com
-+.full:developer.microsoft.com
-+.full:developers.facebook.com
 +.full:dl.begellhouse.com
 +.full:f3b7q2p3.ssl.hwcdn.net
 +.full:faronics.kayako.com
@@ -8049,8 +8065,6 @@
 +.full:gitlab-assets.oss-cn-hongkong.aliyuncs.com
 +.full:gog-cdn-lumen.secure2.footprint.net
 +.full:hb4bbbbb.pmhcjk.com
-+.full:hls-amt.itunes.apple.com
-+.full:hls.itunes.apple.com
 +.full:hpstore.corpmerchandise.com
 +.full:http-intake.logs.us5.datadoghq.com
 +.full:hub.slarker.me
@@ -8059,11 +8073,8 @@
 +.full:incoming.telemetry.mozilla.org
 +.full:licdn.cn.cdn20.com
 +.full:link.theplatform.com
-+.full:location.microsoft.com
 +.full:medone-education.thieme.com
-+.full:mscrl.microsoft.com
 +.full:nbbb1bb7.pmhcjk.com
-+.full:np-edge.itunes.apple.com
 +.full:ntp0.ntp-servers.net
 +.full:ntp1.ntp-servers.net
 +.full:ntp2.ntp-servers.net
@@ -8072,12 +8083,9 @@
 +.full:ntp5.ntp-servers.net
 +.full:ntp6.ntp-servers.net
 +.full:ntp7.ntp-servers.net
-+.full:ocsp.microsoft.com
-+.full:oneocsp.microsoft.com
 +.full:ood.opsource.net
++.full:openai.qualtrics.com
 +.full:p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
-+.full:packages.microsoft.com
-+.full:play-edge.itunes.apple.com
 +.full:public-us-pingsx.api.clonoth.com
 +.full:q676790b.pmhcjk.com
 +.full:roovza-launches.appsflyersdk.com
@@ -8098,25 +8106,13 @@
 +.full:rsshub.umzzz.com
 +.full:rsshub.woodland.cafe
 +.full:rsshub2.asailor.org
-+.full:ssl-lvlt.cdn.ea.com
 +.full:stdtime.gov.hk
 +.full:straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
-+.full:time.apple.com
-+.full:time.asia.apple.com
-+.full:time.euro.apple.com
-+.full:time.facebook.com
 +.full:time.hko.hk
-+.full:time1.facebook.com
-+.full:time2.facebook.com
-+.full:time3.facebook.com
-+.full:time4.facebook.com
-+.full:time5.facebook.com
 +.full:ubisoft.siteintercept.qualtrics.com
-+.full:uts-api.itunes.apple.com
 +.full:vsmarketplacebadge.apphb.com
 +.full:widgets.stripst.com
 +.full:ws.audioscrobbler.com
-+.full:www.microsoft.com
 +.full:zftksc.cdn-settings.appsflyersdk.com
 +.full:zftksc.launches.appsflyersdk.com
 +.fulldesisex.com
@@ -8815,8 +8811,12 @@
 +.google.org
 +.google.ventures
 +.googleacquisitionmigration.com
++.googleadapis.com
++.googleads-cn.com
++.googleads.com
 +.googleadservices-cn.com
 +.googleadservices.com
++.googleadsserving.cn
 +.googleanalytics.com
 +.googleapis-cn.com
 +.googleapis.cn
@@ -8989,6 +8989,7 @@
 +.group-ib.com
 +.groupfun.com
 +.groups.com
++.grreoutletsale.com
 +.grss-ieee.org
 +.grupobmw.com
 +.gs
@@ -10403,6 +10404,7 @@
 +.ilovelongtoes.com
 +.ilovexs.com
 +.im
++.im-apps.net
 +.im.tv
 +.imac-apple.com
 +.imac-applecomputer.com
@@ -11761,6 +11763,7 @@
 +.lacomics.org
 +.ladbrokes.com
 +.ladies.com
++.ladsp.com
 +.ladybaba.net
 +.ladyboygold.com
 +.ladyboypornonly.com
@@ -12842,6 +12845,7 @@
 +.microsoft365.com
 +.microsoftaccountguard.com
 +.microsoftadc.com
++.microsoftads.com
 +.microsoftadvertising.com
 +.microsoftadvertisingregionalawards.com
 +.microsoftaffiliates.com
@@ -13188,6 +13192,7 @@
 +.mobileporngames.com
 +.mobilepornmovies.com
 +.mobilevrxxx.com
++.mobilism.org
 +.mobmyanmar.com
 +.mobypicture.com
 +.mochajs.org
@@ -13463,6 +13468,7 @@
 +.ms365surfaceoffer.com
 +.ms4dre.com
 +.msa-it.org
++.msads.net
 +.msauth.net
 +.mschallenge2018.com
 +.msd
@@ -13600,6 +13606,7 @@
 +.my9nj.com
 +.myaccountglobalcash.com
 +.myactimes.com
++.myadx.net
 +.myamateurgirls.net
 +.myamateurtv.com
 +.myanniu.com
@@ -13952,6 +13959,7 @@
 +.nejm.org
 +.nekoslovakia.net
 +.nekoxxx.com
++.nelreports.net
 +.nenastran.com
 +.nenitas.club
 +.nentindo.net
@@ -14841,6 +14849,7 @@
 +.open.com.hk
 +.openai.com
 +.openai.org
++.openaifoundation.org
 +.openaimerge.com
 +.openallweb.com
 +.openamt.com
@@ -16420,6 +16429,7 @@
 +.qutebrowser.org
 +.qvodzy.org
 +.qwant.com
++.qwapi.com
 +.qwen.com
 +.qx.net
 +.qxbbs.org
@@ -17093,6 +17103,8 @@
 +.samsclub
 +.samsung
 +.samsung.com
++.samsungadhub.com
++.samsungads.com
 +.samsungapps.com
 +.samsungcloud.com
 +.samsungconsent.com
@@ -17360,6 +17372,7 @@
 +.services-apple.net
 +.services-exchange.com
 +.serviceshp.com
++.serving-sys.com
 +.serviporno.com
 +.sesawe.net
 +.sesawe.org
@@ -17961,6 +17974,7 @@
 +.sn-esp.site
 +.snap-dev.net
 +.snap.com
++.snapads.com
 +.snapchat.com
 +.snapdragon.cn
 +.snapdragonbooth.com
@@ -17986,6 +18000,7 @@
 +.socailcam.com
 +.socalbmw.com
 +.soccermatchpass.com
++.socdm.com
 +.social.com
 +.socialblade.com
 +.socialcam.com
@@ -19629,6 +19644,7 @@
 +.tubeislam.com
 +.tubelombia.net
 +.tubemature.tv
++.tubemogul.com
 +.tubemovies4k.com
 +.tubeorigin.com
 +.tubepatrol.org
@@ -20321,6 +20337,7 @@
 +.videomo.com
 +.videopediaworld.com
 +.videopress.com
++.videos.com
 +.videos4sale.com
 +.videosamadoresreais.com
 +.videosdemadurasx.com
@@ -20585,6 +20602,7 @@
 +.volvotrucks.com.co
 +.volvotrucks.hk
 +.volvotrucks.net
++.vom
 +.vomitkings.com
 +.vortexmachining.com
 +.vot.org
@@ -20885,6 +20903,8 @@
 +.webtoons.com
 +.webtoonscorp.com
 +.webtype.com
++.webvisor.com
++.webvisor.org
 +.webwarper.net
 +.webworkerdaily.com
 +.wechatlawsuit.com
@@ -21960,6 +21980,7 @@
 +.ya.cc
 +.yaddal.tv
 +.yadori.club
++.yads.tech
 +.yaeby.info
 +.yaeby.pro
 +.yahoo
@@ -22004,9 +22025,11 @@
 +.yandexcom.net
 +.yandexdataschool.com
 +.yandexgo.com
++.yandexmetrica.com
 +.yandexwebcache.net
 +.yanghengjun.com
 +.yangjianli.com
++.yango-ads.com
 +.yango-b2b.com
 +.yango-team.com
 +.yango-tech.com
