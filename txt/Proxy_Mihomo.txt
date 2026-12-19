@@ -2315,7 +2315,6 @@
 +.b-ok.cc
 +.b-ok.global
 +.b-ok.org
-+.b000webhost.com
 +.b0ne.com
 +.b3boos.com
 +.b6b33.com
@@ -2545,7 +2544,6 @@
 +.beats-bydrdre.net
 +.beats-bydre-mall.com
 +.beats-bydrecheapsale.com
-+.beats-bydreitbart.com
 +.beats-bydreoutletonline.com
 +.beats-bydreoutletsale.com
 +.beats-bydreoutletsale.net
@@ -5164,7 +5162,6 @@
 +.czechmassage.com
 +.czechstreets.com
 +.czechvr.com
-+.czechwifeswap.capheneos.org
 +.czechwifeswap.com
 +.cztv117.shop
 +.d-fukyu.com
@@ -8989,7 +8986,6 @@
 +.group-ib.com
 +.groupfun.com
 +.groups.com
-+.grreoutletsale.com
 +.grss-ieee.org
 +.grupobmw.com
 +.gs
@@ -10903,6 +10899,7 @@
 +.itnel.com
 +.itools.info
 +.itripto.com
++.itsacg.com
 +.itsaol.com
 +.itsbetterwhenyouwinit.com
 +.itsfuck.com
@@ -20337,7 +20334,6 @@
 +.videomo.com
 +.videopediaworld.com
 +.videopress.com
-+.videos.com
 +.videos4sale.com
 +.videosamadoresreais.com
 +.videosdemadurasx.com
@@ -20602,7 +20598,6 @@
 +.volvotrucks.com.co
 +.volvotrucks.hk
 +.volvotrucks.net
-+.vom
 +.vomitkings.com
 +.vortexmachining.com
 +.vot.org
