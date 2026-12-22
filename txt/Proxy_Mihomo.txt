@@ -161,6 +161,7 @@
 +.1password.co
 +.1password.com
 +.1password.community
++.1password.drift.click
 +.1passwordservices.com
 +.1passwordusercontent.com
 +.1point3acres.com
@@ -566,7 +567,6 @@
 +.9xav.cc
 +.9xlove.xyz
 +.9zipai.net
-+.a
 +.a-hentai.tv
 +.a-msedge.net
 +.a-normal-day.com
@@ -576,7 +576,6 @@
 +.a2z.com
 +.a7sex.com
 +.aa77kk.com
-+.aaa
 +.aaagradeheadphones.com
 +.aaapp.cyou
 +.aabb1802.com
@@ -1924,7 +1923,6 @@
 +.attalascom.com
 +.attbelieves.com
 +.attbusiness.net
-+.attbusinester.com
 +.attcenter.com
 +.attcollaborate.com
 +.attdns.com
@@ -2108,7 +2106,6 @@
 +.autodeskworkshop.net
 +.autodraw.com
 +.autoesporte.com
-+.autofinanceors.com
 +.automaton-media.com
 +.automotive-cadcam.com
 +.autoru.me
@@ -2312,13 +2309,13 @@
 +.azurestackvalidation.com
 +.azurestaticapps.net
 +.azurewebsites.net
++.b+.aaa
 +.b-cdn.net
 +.b-eroland.net
 +.b-ok.asia
 +.b-ok.cc
 +.b-ok.global
 +.b-ok.org
-+.b.me
 +.b0ne.com
 +.b3boos.com
 +.b6b33.com
@@ -2550,7 +2547,6 @@
 +.beats-by-dre-australia.com
 +.beats-bydrdre.net
 +.beats-bydre-mall.com
-+.beats-bydre-mall.com1password.drift.click
 +.beats-bydrecheapsale.com
 +.beats-bydreoutletonline.com
 +.beats-bydreoutletsale.com
@@ -2979,7 +2975,6 @@
 +.bidorbuyindia.com
 +.biedian.me
 +.big.one
-+.big.onenetcup.net
 +.bigassporn.tv
 +.bigbeans.solutions
 +.bigbigchannel.com.hk
@@ -5167,7 +5162,6 @@
 +.czechav.com
 +.czechbiporn.com
 +.czechcasting.com
-+.czechhuncgvipss.com
 +.czechhunter.com
 +.czechlesbians.com
 +.czechmassage.com
@@ -5387,7 +5381,6 @@
 +.delets.online
 +.delicious.com
 +.dell
-+.dell.cmschool.net
 +.dell.com
 +.dell.com.co
 +.dell.com.hk
@@ -7511,6 +7504,7 @@
 +.flexibits.com
 +.flexsig.com
 +.flgjustice.org
++.flgjustice.orjim.com
 +.fli8.xyz
 +.flickr
 +.flickr.com
@@ -10190,6 +10184,7 @@
 +.ibytedtos.com
 +.icams.com
 +.iccf.com
++.icconstructor.com
 +.ice
 +.icedrive.net
 +.icegay.tv
@@ -12643,7 +12638,6 @@
 +.mayamentor.net
 +.mayamentors.com
 +.mayamentors.net
-+.mayaments.net
 +.mayaonlinux.com
 +.mayaonmac.com
 +.mayaonosx.com
@@ -13198,6 +13192,7 @@
 +.mnewstv.com
 +.mo
 +.mo.co
++.mo.com
 +.mobatek.net
 +.mobile-icq.com
 +.mobile01.com
@@ -15070,7 +15065,7 @@
 +.pacopacomama.com
 +.paddle.com
 +.paddleapi.com
-+.padmanet.com
++.padmanet.g
 +.paerosnen.club
 +.page
 +.page.link
@@ -16726,6 +16721,7 @@
 +.registeridm.com
 +.reimu.net
 +.reiporno.com
++.reitbart.com
 +.relateiq.com
 +.relaxbbs.com
 +.releaseinternational.org
@@ -20100,7 +20096,6 @@
 +.urbansurvival.com
 +.urchin.com
 +.urduvoa.com
-+.ureitbart.com
 +.urhtbooks.com
 +.urlborg.com
 +.urlgalleries.net
@@ -20622,6 +20617,7 @@
 +.vodka
 +.voicettank.org
 +.vokevr.com
++.volna.top
 +.volvo
 +.volvo.com
 +.volvobrandshop.com
