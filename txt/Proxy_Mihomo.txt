@@ -576,6 +576,7 @@
 +.a2z.com
 +.a7sex.com
 +.aa77kk.com
++.aaa
 +.aaagradeheadphones.com
 +.aaapp.cyou
 +.aabb1802.com
@@ -2309,7 +2310,6 @@
 +.azurestackvalidation.com
 +.azurestaticapps.net
 +.azurewebsites.net
-+.b+.aaa
 +.b-cdn.net
 +.b-eroland.net
 +.b-ok.asia
@@ -7504,7 +7504,6 @@
 +.flexibits.com
 +.flexsig.com
 +.flgjustice.org
-+.flgjustice.orjim.com
 +.fli8.xyz
 +.flickr
 +.flickr.com
@@ -10184,7 +10183,6 @@
 +.ibytedtos.com
 +.icams.com
 +.iccf.com
-+.icconstructor.com
 +.ice
 +.icedrive.net
 +.icegay.tv
@@ -13192,7 +13190,6 @@
 +.mnewstv.com
 +.mo
 +.mo.co
-+.mo.com
 +.mobatek.net
 +.mobile-icq.com
 +.mobile01.com
@@ -15065,7 +15062,7 @@
 +.pacopacomama.com
 +.paddle.com
 +.paddleapi.com
-+.padmanet.g
++.padmanet.com
 +.paerosnen.club
 +.page
 +.page.link
@@ -16721,7 +16718,6 @@
 +.registeridm.com
 +.reimu.net
 +.reiporno.com
-+.reitbart.com
 +.relateiq.com
 +.relaxbbs.com
 +.releaseinternational.org
