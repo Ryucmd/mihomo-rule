@@ -576,7 +576,6 @@
 +.a2z.com
 +.a7sex.com
 +.aa77kk.com
-+.aaa
 +.aaagradeheadphones.com
 +.aaapp.cyou
 +.aabb1802.com
@@ -9936,6 +9935,7 @@
 +.hpstore.corpmerchandise.com
 +.hpstorethailand.com
 +.hpsupport.com
++.hpsuresu+.aaa
 +.hpsuresupply.com
 +.hptechventures.com
 +.hpto.net
@@ -16083,6 +16083,7 @@
 +.ppe.lawyer
 +.pplah.com
 +.pplusstatic.com
++.pply.com
 +.ppnnpp.com
 +.ppp91.cc
 +.pppds.com
