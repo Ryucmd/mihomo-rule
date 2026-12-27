@@ -1,3 +1,4 @@
++..com
 +.000webhost.com
 +.01.org
 +.02weqj32.com
@@ -1436,6 +1437,7 @@
 +.annamilk.com
 +.annas-archive.org
 +.annatam.com
++.anntw.com
 +.annualpelvicexam.com
 +.annualreviews.org
 +.anobii.com
@@ -1848,6 +1850,7 @@
 +.asiaone.com
 +.asiasociety.org
 +.asiatgp.com
++.asiatimes.com
 +.asjmapihost.cc
 +.ask.com
 +.askfacebook.net
@@ -2725,7 +2728,6 @@
 +.beatsdresalestore.com
 +.beatsdresolo2013.com
 +.beatsdreus.com
-+.beatsdut-tibetain.org
 +.beatsearbudsheadphoness.com
 +.beatselectronic.net
 +.beatselectronics.com
@@ -4366,6 +4368,7 @@
 +.chess.com
 +.chesscomfiles.com
 +.chhongbi.org
++.chiangraitimes.com
 +.chianxv.buzz
 +.chicagolandbmw.com
 +.chicagoncmtv.com
@@ -5152,7 +5155,7 @@
 +.cybermondaybeats4sale.com
 +.cyberpunk.net
 +.cyberx.com
-+.cygames.com
++.cygames000webhost.com
 +.cygwin.com
 +.cylink.pro
 +.cylink0122.icu
@@ -5327,7 +5330,6 @@
 +.de-rtnews.com
 +.de-rtnews.net
 +.de-sci.org
-+.de.vica.info
 +.de1lib.org
 +.deadhouse.org
 +.deadline.com
@@ -9041,6 +9043,7 @@
 +.guishan.org
 +.gumroad.com
 +.gun-world.net
++.gunosy.com
 +.gunsamerica.com
 +.gunsandammo.com
 +.guo.media
@@ -10142,6 +10145,7 @@
 +.i-book.net
 +.i-cable.com
 +.i-cablecomm.com
++.i-meihua.com
 +.i-o-u.info
 +.i-scmp.com
 +.i.jeded.com
@@ -10630,7 +10634,6 @@
 +.instastyle.tv
 +.instawank.com
 +.instgram.com
-+.instit000webhost.com
 +.institut-tibetain.org
 +.instituteofwar.org
 +.instructables.com
@@ -10975,6 +10978,7 @@
 +.izles.net
 +.izlesem.org
 +.izmirautodeskegitimleri.com
++.j-cast.com
 +.j2objc.org
 +.jabcomix.com
 +.jable.one
@@ -14082,6 +14086,7 @@
 +.newmonsterbeatsheadphones.com
 +.newpipe.net
 +.newpppp.com
++.news.livedoor.com
 +.news18.com
 +.newsamerica.com
 +.newsancai.com
@@ -14101,6 +14106,7 @@
 +.newsmaxtv.com
 +.newsnowfox.com
 +.newspeak.cc
++.newspicks.com
 +.newssyndication.com
 +.newstamago.com
 +.newstapa.org
@@ -14190,6 +14196,7 @@
 +.nico
 +.nicolepeters.com
 +.niconico.com
++.nifty.com
 +.nighost.org
 +.night.livedoor.biz
 +.nightlife141.com
@@ -16746,7 +16753,6 @@
 +.repe21.com
 +.replit.com
 +.repotama.com
-+.resale2013.com
 +.resao.com
 +.researchandcare.org
 +.researchgate.net
@@ -17012,7 +17018,6 @@
 +.rukoebxx.com
 +.rukor.org
 +.rulaisc-tv.buzz
-+.rule34.ue-plus.net
 +.rule34h.com
 +.rule34pornvids.com
 +.rule34video.com
@@ -17949,6 +17954,7 @@
 +.slinginternational.com
 +.slinkset.com
 +.slotbitches.com
++.slownews.com
 +.slutload.com
 +.slutmoonbeam.com
 +.sluts.xyz
@@ -17975,6 +17981,7 @@
 +.smarthide.com
 +.smartmailcloud.com
 +.smartnastran.com
++.smartnews.com
 +.smartone.com
 +.smartoneholdings.com
 +.smartonerobotics.com
@@ -18991,8 +18998,11 @@
 +.thaichix.com
 +.thaicn.com
 +.thaicuties.com
++.thaiexaminer.com
 +.thaigirls.net
 +.thaigirls100.net
++.thaipbsworld.com
++.thaipublica.org
 +.thanksloyalty.com
 +.thawte.com
 +.thd
@@ -20355,6 +20365,7 @@
 +.viber.co
 +.viber.com
 +.viber.me
++.vica.info
 +.victimsofcommunism.org
 +.vid.me
 +.vidble.com
