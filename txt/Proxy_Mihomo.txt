@@ -8062,6 +8062,7 @@
 +.full:adeventtracker.spotify.com:@ads
 +.full:adfstat.yandex.ru:@ads
 +.full:adobeereg.com
++.full:ads-api.twitter.com:@ads
 +.full:ads-gate.wildberries.ru:@ads
 +.full:ads-img.mozilla.org:@ads
 +.full:ads-integration.rustore.ru:@ads
@@ -8146,7 +8147,6 @@
 +.full:crl.versign.net
 +.full:databank.worldbank.org
 +.full:datarouter.apps.netherrealm.com
-+.full:dc.applicationinsights.azure.com:@telemetry
 +.full:dc.services.visualstudio.com:@telemetry
 +.full:deutschewelle.h-cdn.com
 +.full:disney.my.sentry.io:@ads,@telemetry
@@ -8171,7 +8171,6 @@
 +.full:informer.yandex.ru:@ads
 +.full:licdn.cn.cdn20.com
 +.full:link.theplatform.com
-+.full:live.applicationinsights.azure.com:@telemetry
 +.full:log.strm.yandex.ru:@ads,@telemetry
 +.full:loyalnost-adv.ozon.ru:@ads
 +.full:marketing-info.wildberries.ru:@ads
@@ -8253,6 +8252,8 @@
 +.full:stats.rustore.ru:@ads,@telemetry
 +.full:stats.telega.info:@ads,@telemetry
 +.full:stats.vk-portal.net:@ads,@telemetry
++.full:stats.wordpress.com:@telemetry
++.full:stats.wp.com:@telemetry
 +.full:stdtime.gov.hk
 +.full:straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 +.full:t.mail.ru:@ads
@@ -10793,6 +10794,7 @@
 +.instituteofwar.org
 +.instructables.com
 +.insuyo.xyz
++.int-azure-api.net
 +.intagram.com
 +.intagrm.com
 +.intc.com
@@ -14024,6 +14026,7 @@
 +.namgyalmonastery.org
 +.namu.wiki
 +.nan-net.com
++.nano.org
 +.nanopool.org
 +.nanyang.com
 +.nanyangpost.com
@@ -18524,6 +18527,7 @@
 +.starott.com
 +.starp2p.com
 +.starplus.com
++.starrails.com
 +.starship-ent.com
 +.starsze.icu
 +.start.com
@@ -20301,6 +20305,7 @@
 +.usvimosquito.com
 +.usvimosquitoproject.com
 +.utdstc.com
++.utopia.cool
 +.utopianpal.com
 +.uu-gg.com
 +.uug22.com
@@ -21303,6 +21308,7 @@
 +.wimpmusic.com
 +.windows
 +.windows-int.net
++.windows-ppe.net
 +.windows.com
 +.windows.net
 +.windows8.hk
